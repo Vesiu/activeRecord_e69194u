@@ -1,4 +1,2 @@
-# TP Active Record
-
-## Membres du groupe
+TP Active Record
 - Jules Gioria : e69194u
